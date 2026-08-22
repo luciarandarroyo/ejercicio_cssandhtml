@@ -1,0 +1,318 @@
+
+
+:root {
+    --color1: #FDE2E4;
+    --color2: #FAD2E1;
+    --color3: #E2ECE9;
+    --color4: #BEE1E6;
+    --color5: #DFE7FD;
+}
+
+
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--color1);
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    color:#1d1c3a;
+    column-wrap: nowrap;
+
+}
+
+nav{
+    background-color: var(--color1);
+    width: 100%;
+    padding:10px;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    height: 80px ;
+}
+
+.menu{
+    visibility: hidden;
+    width: 50px;
+    height: 50px;
+    justify-self: flex-start;
+}
+
+
+
+.logo1{
+    width: 150px;
+    height: 40px;
+}
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap:30px;
+    align-items: center;
+    
+}
+
+.enadopcion{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+
+   
+    
+}
+    
+
+.imagenes{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 20px;
+    padding: 10px;
+    margin-right: 10px;
+
+   
+}
+
+section.enadopcion h1{
+    text-align: center;
+    margin-bottom: 20px;
+    margin-right: 10px;
+}
+
+
+.apolo, .walter, .chispa, .balu, .brenda, .mariloli, .marques, .mufi, .nacho{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 2cqh;
+    background-color: var(--color1);
+    box-shadow: 0px 0px 10px rgba(193, 122, 159, 0.751);
+    margin-bottom: 20px;
+
+}
+
+
+.apolo:hover, .walter:hover, .chispa:hover, .balu:hover, .brenda:hover, .mariloli:hover, .marques:hover, .mufi:hover, .nacho:hover {
+
+    transform: translateY(-6px)
+}
+
+a:hover{
+    color:#FAD2E1
+}
+
+.videochispa{
+    height: 250px;
+    align-self: start;
+    margin-right: 10px;
+}
+
+.casadeacogida{
+    display: flex;
+    gap:100px;
+    margin-top: 30px;
+    margin-right: 10px;
+    flex-wrap: wrap;
+}
+
+
+.casadeacogida1{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    width: 50%;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px;
+}
+.formulario{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+    gap:20px;
+}
+
+.acogida{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+
+    
+
+}
+
+input{
+    width: 280px;
+    border-radius: 19px;
+    border:2px solid;
+    padding: 2px;
+}
+textarea{
+    width: 280px;
+    border-radius: 19px;
+    border:2px solid;
+    padding: 10px;
+
+}
+button{
+    border-radius: 19px;
+    border:2px solid;
+    padding: 5px;
+    background-color: #FAD2E1;
+}
+
+button:hover{
+    background-color: aquamarine;
+}
+.apolito{
+    align-self: end;
+    width: 350px;
+    height: 250px;
+    justify-self: end;
+    gap:150px;
+}
+
+
+.funcionesvoluntario{
+    width: 50%;
+    gap:20px;
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.haztevoluntario{
+    margin-top: 50px;
+    display: flex;
+    gap: 150px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+ol{
+     display: flex;
+    flex-direction: column;
+    align-content: center;
+    gap: 10px;
+    padding: 20px;
+    width: 250px;
+    border-radius: 2cqh;
+    background-color: var(--color1);
+    box-shadow: 0px 0px 10px rgba(193, 122, 159, 0.751);
+    margin-bottom: 20px;
+    margin-left: 120px;
+    margin-top: 20px;
+
+}
+
+ol:hover{
+    transform: translateY(-6px)
+}
+
+
+
+footer>div>a>img, footer>div>img{
+    width: 40px;
+    height: 40px;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-top: 30px;
+    position: static;
+}
+footer>p{
+    background-color: white;
+}
+
+footer>div, footer>div>a{
+    background-color: white;
+}
+
+@media only screen and (max-width: 629px) {
+    nav{
+        visibility: hidden;
+        position: relative;
+    }
+    .menu{
+        visibility: visible;
+        background-color: #FAD2E1;
+        width: 75px;
+    }
+    .imagenes{
+        display: flex;
+        flex-direction: column;
+
+    
+    }
+    .casadeacogida{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        
+    }
+    .casadeacogida1{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .formulario{
+        width: 100%;
+    }
+    .haztevoluntario{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap:10px;
+    }
+    .funcionesvoluntario{
+        width: 100%;
+    }
+    .apolito{
+        align-self: center;
+        padding-right: 10px;
+       
+}
+ .videochispa{
+    width: 350px;
+    justify-self: center;
+    align-self: center;
+    padding-right: 25px;
+ }
+ h2{
+    padding-left: 15px;
+    padding-right: 10px;
+
+ }
+ol{
+    padding-right: 40px;
+    margin-left: 70px;
+    margin-bottom: 10px;
+}
+footer{
+    position: relative;
+    margin-top: 30px;
+}
+}
