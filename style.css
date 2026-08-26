@@ -3,9 +3,10 @@
 :root {
     --color1: #FDE2E4;
     --color2: #FAD2E1;
-    --color3: #E2ECE9;
-    --color4: #BEE1E6;
-    --color5: #DFE7FD;
+    --color3:aquamarine;
+    --color4: #2096a8;
+    --color5: #1d1c3a
+
 }
 
 
@@ -17,7 +18,7 @@
     overflow-x: hidden;
     font-family: 'Poppins', sans-serif;
     text-decoration: none;
-    color:#1d1c3a;
+    color:var(--color5);
     column-wrap: nowrap;
 
 }
@@ -87,7 +88,7 @@ section.enadopcion h1{
 }
 
 
-.apolo, .walter, .chispa, .balu, .brenda, .mariloli, .marques, .mufi, .nacho{
+.imagenesadopcion{
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -102,13 +103,12 @@ section.enadopcion h1{
 }
 
 
-.apolo:hover, .walter:hover, .chispa:hover, .balu:hover, .brenda:hover, .mariloli:hover, .marques:hover, .mufi:hover, .nacho:hover {
-
+.imagenesadopcion:hover{
     transform: translateY(-6px)
 }
 
 a:hover{
-    color:#FAD2E1
+    color:var(--color4)
 }
 
 .videochispa{
@@ -140,7 +140,8 @@ a:hover{
     justify-content: center;
     flex-direction: column;
     align-items: center;
-    width: 30%;
+    width: 220px;
+    
     gap:20px;
 }
 
@@ -157,13 +158,13 @@ a:hover{
 }
 
 input{
-    width: 280px;
+    width: 220px;
     border-radius: 19px;
     border:2px solid;
     padding: 2px;
 }
 textarea{
-    width: 280px;
+    width: 220px;
     border-radius: 19px;
     border:2px solid;
     padding: 10px;
@@ -173,11 +174,11 @@ button{
     border-radius: 19px;
     border:2px solid;
     padding: 5px;
-    background-color: #FAD2E1;
+    background-color:var(--color4);
 }
 
 button:hover{
-    background-color: aquamarine;
+    background-color: var(--color3);
 }
 .apolito{
     align-self: end;
@@ -206,7 +207,7 @@ button:hover{
 }
 
 ol{
-     display: flex;
+    display: flex;
     flex-direction: column;
     align-content: center;
     gap: 10px;
@@ -216,7 +217,7 @@ ol{
     background-color: var(--color1);
     box-shadow: 0px 0px 10px rgba(193, 122, 159, 0.751);
     margin-bottom: 20px;
-    margin-left: 120px;
+    margin-left: 50px;
     margin-top: 20px;
 
 }
@@ -237,21 +238,21 @@ footer{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background-color: white;
+    background-color: var(--color2);
     padding-top: 20px;
     padding-bottom: 20px;
     margin-top: 30px;
     position: static;
 }
 footer>p{
-    background-color: white;
+    background-color:var(--color2);
 }
 
 footer>div, footer>div>a{
     background-color: white;
 }
 
-@media only screen and (max-width: 629px) {
+@media only screen and (max-width: 626px) {
     nav{
         visibility: hidden;
         position: relative;
